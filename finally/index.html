@@ -22,16 +22,16 @@
   .meta{grid-area:meta;min-width:0}
   .title{font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .now{font-size:14px;color:var(--muted);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .ctl{grid-area:ctl;align-self:end;display:flex;align-items:center;gap:4px;margin-top:10px;min-width:0}
-  .ic{background:none;border:0;color:var(--ink);cursor:pointer;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;opacity:.85;flex:none}
+  .ctl{grid-area:ctl;align-self:end;display:flex;align-items:center;gap:2px;margin-top:10px;min-width:0}
+  .ic{background:none;border:0;color:var(--ink);cursor:pointer;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;opacity:.85;flex:none}
   .ic:hover{opacity:1;background:var(--hover)}
   .ic svg{width:18px;height:18px}
   .fillic svg path,.fillic svg rect{fill:currentColor}
   .ic.small svg{width:16px;height:16px}
   .rate{font-size:12px;font-weight:600;color:var(--muted);min-width:30px}
-  .play{margin-left:auto;width:48px;height:48px;border-radius:50%;border:0;background:var(--btn);color:var(--btnInk);display:grid;place-items:center;cursor:pointer;flex:none;transition:transform .1s}
+  .play{margin-left:auto;width:40px;height:40px;border-radius:50%;border:0;background:var(--btn);color:var(--btnInk);display:grid;place-items:center;cursor:pointer;flex:none;transition:transform .1s}
   .play:hover{transform:scale(1.04)}
-  .play svg{width:20px;height:20px}
+  .play svg{width:16px;height:16px}
   .play svg path,.play svg rect{fill:currentColor}
 
   .bar{display:flex;align-items:center;gap:8px;padding:0 16px 10px;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -73,15 +73,17 @@
     .head{grid-template-columns:88px minmax(0,1fr);column-gap:12px;padding:14px 14px 10px}
     .cover{width:88px;height:88px}
     .title{font-size:17px}
-    .play{width:44px;height:44px}
+    .play{width:38px;height:38px}
   }
   /* narrow: cover + title on top, controls get their own full row */
-  @media (max-width:380px){
+  @media (max-width:400px){
     .head{grid-template-columns:56px minmax(0,1fr);grid-template-areas:"cover meta" "ctl ctl";column-gap:12px;padding:12px 12px 8px}
     .cover{width:56px;height:56px;border-radius:6px}
     .title{font-size:15px;-webkit-line-clamp:3}
     .now{font-size:13px;margin-top:3px}
     .ctl{margin-top:10px}
+    .play{width:34px;height:34px}
+    .play svg{width:14px;height:14px}
     .bar{padding:0 12px 8px}
     ol{padding:2px 4px 8px}
     li.t{grid-template-columns:22px minmax(0,1fr) auto auto;gap:8px;padding:8px 6px}
